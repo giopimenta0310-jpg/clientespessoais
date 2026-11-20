@@ -1,15 +1,34 @@
 # Contexto atual — Margô Cafés Especiais
 
-**Atualizado em:** 02/11/2026
+**Atualizado em:** 20/11/2026
 **Fase:** operação e atração de visitas; a inauguração já aconteceu.
 **Abertura confirmada:** 10/10/2026
 **Instagram:** `@margocafesespeciais`
 **Endereço:** Rua Presidente de Gaulle, 3331, Joinville
 **Google Maps:** https://share.google/Ucknxjqq5JECkXUXs
 
+## Pilares de conteúdo na prática · leitura de 20/11
+
+O [guia de marca para Instagram](Sistema-de-conteudo/margo-social-workflow/references/margo-brand-context.md) registra quatro frentes para planejar as pautas. A leitura abaixo cruza esse guia com o [calendário](Entregaveis/Relatorios/Planejamento/PLANEJAMENTO_E_BANCO_DE_IDEIAS.md), os [cards de novembro](Entregaveis/CADASTRO_PLATAFORMA_04-11-2026.md) e os materiais das oficinas. Os exemplos incluem pautas planejadas e peças em produção.
+
+| Frente registrada | Como aparece com a casa aberta |
+| --- | --- |
+| Desejo de produto | Dar vontade de provar e ajudar a escolher. O mocha em preparo mostra o lado do café. O gratinado do Croque Meu Senhor e o pão de canela mostram o lado da cozinha. |
+| Pessoas e autoria | Ouvir quem faz a casa acontecer. Na série Favoritos, a Bruna fala do carrot cake que, para ela, tem gosto de Natal, e a Suelen explica sua ligação com o perfil do V60. A série pode incluir qualquer pessoa que trabalhe no dia a dia da Margô. |
+| Espaço ganhando forma | Com a casa aberta, o foco passou da obra para **a casa e os encontros**. A mesa para grupos, a oficina de kokedamas com Silvia Citrini, o Yoga & Brunch com Ale Santos e o Margô Sessions mostram o que as pessoas podem viver ali. |
+| Facilitar a visita | Responder às dúvidas de quem pretende ir. Entram horários de feriado, inscrições, valores, o que levar para uma oficina e as condições de Open Coffee, aniversário e amigo secreto nos Destaques. |
+
+O [diagnóstico estratégico](Entregaveis/diagnostico-e-planejamento-lancamento-margo-v03.md) organiza os assuntos em café e descoberta, cozinha e desejo, Margô como lugar, e pessoas, cultura e bastidores. O guia de Instagram organiza as pautas pela função. Café e cozinha continuam com espaço próprio no calendário. A cultura local aparece nas pessoas convidadas e na programação da casa. “A casa e os encontros” é uma síntese da fase pós-abertura, sem registro de aprovação de um novo nome de pilar.
+
+## Continuidade de novembro
+
+- Para as datas dos cards, consultar o [registro de 04/11](Entregaveis/CADASTRO_PLATAFORMA_04-11-2026.md) e as atualizações posteriores da agenda. O arquivo v17 registra o planejamento de 02/11.
+- A agenda informada em 17/11 inclui oficina de kokedamas em 29/11, Yoga & Brunch em 06/12 e Margô Sessions em 13/12. As datas são dos encontros. O texto de divulgação da segunda edição do yoga foi elaborado como proposta.
+- Para a oficina de kokedamas, a versão mais recente da [arte na escada](Entregaveis/margozinha-oficina-kokedamas-escada-v05.png) ajusta a proporção da cabeça. A [personagem de corpo inteiro](Assets/Personagem/margozinha-kokedama-corpo-inteiro-v01.png) e o [sticker da planta](Assets/Elementos/sticker-kokedama-v01.png) foram produzidos separadamente. Publicação e aprovação final não foram verificadas nesta revisão.
+
 ## Fontes de verdade
 
-- **Planejamento vigente — v14, consolidado em 31/10 e sincronizado em 02/11:** [calendário interativo de novembro a janeiro](Entregaveis/Relatorios/Planejamento/MARGO_CALENDARIO_E_IDEIAS.html), [PDF](Entregaveis/Relatorios/Planejamento/CALENDARIOS_NOVEMBRO_A_JANEIRO.pdf), [JSON v14](Entregaveis/Relatorios/Planejamento/PLANEJAMENTO_MARGO_v14.json) e [guia](Entregaveis/Relatorios/README.md). Esta versão prevalece sobre calendários anteriores para novembro em diante. Cada post indica material e pendências, separados da aprovação/publicação. Não houve nova conferência de publicação no Instagram em 02/11.
+- **Planejamento vigente — v17, atualizado em 02/11:** [calendário interativo de novembro a janeiro](Entregaveis/Relatorios/Planejamento/MARGO_CALENDARIO_E_IDEIAS.html), [PDF](Entregaveis/Relatorios/Planejamento/CALENDARIOS_NOVEMBRO_A_JANEIRO.pdf), [JSON v17](Entregaveis/Relatorios/Planejamento/PLANEJAMENTO_MARGO_v17.json) e [guia](Entregaveis/Relatorios/README.md). A pauta de 03/11 agora é Yoga & brunch: R$ 50 por pessoa, com aula, focaccia, trio de molhos e um café entre espresso, V60 ou latte. Permanecem as trocas do pão de canela em 12/11 e do caramelo salgado em 21/11. A v16 foi preservada como histórico. Esta versão prevalece sobre calendários anteriores para novembro em diante. Cada post indica material e pendências, separados da aprovação/publicação. Não houve nova conferência de publicação no Instagram em 02/11.
 - **Materiais de captação:** [inventário e seleção](Entregaveis/Relatorios/Planejamento/Inventario-Drive/GUIA_MATERIAIS_E_PRIORIDADES.html). Drive com 110 arquivos, 93 fotos e 17 vídeos; Marcos ainda não gravado e yoga em outro lugar, conforme Giovanna. Brutos ficam no Drive; no Git entram índices e prévias.
 - **Diagnóstico editorial de outubro:** [resumo em quatro slides](Entregaveis/Relatorios/2026-10/RESUMO_DIAGNOSTICO_OUTUBRO_v01.pdf), [relatório v03](Entregaveis/Relatorios/2026-10/RELATORIO_EDITORIAL_OUTUBRO_v03.md). Foco em o que repetir, ajustar e testar. Coleta com corte em 30/10, não fechamento certificado do mês civil.
 

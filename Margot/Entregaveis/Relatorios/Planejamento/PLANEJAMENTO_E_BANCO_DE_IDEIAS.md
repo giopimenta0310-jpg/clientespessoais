@@ -1,25 +1,25 @@
 # Planejamento Margô · novembro a janeiro
 
-Atualizado em 31/10/2026. Vigente: HTML interativo e JSON v14 nesta pasta.
+Atualizado em 02/11/2026. Vigente: HTML interativo e JSON v17 nesta pasta. A v16 foi preservada como histórico.
 
 ## Direção editorial
 
-Alternar café, comida e experiência; três favoritos por mês em novembro e dezembro. Novembro: Bruna 05/11, Suelen 17/11 e Marcos 26/11. Amigo secreto 30/11; regras pendentes. Croque estático 07/11 e composição Croque/red velvet/café 24/11, com 17 dias entre eles. Coado antecipado para 10/11 para ocupar a vaga com material de acervo, ainda a conferir. Mocha 12/11 e mesa para grupos 28/11 preservados. Troca de pedidos 15/12 e domingo 16/01 são sugestões dependentes de gravação.
+Alternar café, comida e experiência; três favoritos por mês em novembro e dezembro. Novembro: Bruna 05/11, Suelen 17/11 e Marcos 26/11. Amigo secreto 30/11; regras pendentes. Croque estático 07/11 e composição Croque/red velvet/café 24/11, com 17 dias entre eles. Coado em 10/11, pão de canela em 12/11, caramelo salgado em 21/11 e mesa para grupos em 28/11. O mocha e o Open Coffee saíram das datas e permanecem no banco, sem nova data. Troca de pedidos 15/12 e domingo 16/01 são sugestões dependentes de gravação.
 
 ## Calendário de novembro a janeiro
 
 | Data | Conteúdo | Ideia do post | Formato | Estado |
 |---|---|---|---|---|
 | 2026-11-01 | Pets e crianças | Foto de pet e criança para mostrar que os dois são bem-vindos. | Estático | Definido |
-| 2026-11-03 | oficina de yoga | Mostrar momentos da oficina e a experiência na casa; conferir o material disponível. | Reel | Definido |
+| 2026-11-03 | Yoga & brunch | Aula de yoga + brunch com focaccia, trio de molhos e um café por R$ 50. | Reel | Definido |
 | 2026-11-05 | Favoritos da Bruna | Bruna apresenta os pedidos preferidos e por que gosta deles. | Carrossel | Proposta |
 | 2026-11-07 | Croque em detalhe | Close no gratinado para dar vontade de pedir um salgado. | Estático | Proposta · checar uso |
 | 2026-11-10 | Antes do primeiro gole | Um Reel do preparo do coado: a água no filtro e o café sendo feito. | Reel | Proposta · checar uso |
-| 2026-11-12 | Mocha em preparo | Mostrar as etapas do mocha gravadas por você e finalizar com a bebida pronta. | Reel | Material gravado · edição pendente |
+| 2026-11-12 | Pão de canela | Foto do pão de canela como protagonista, com composição tipográfica editorial. | Estático | Proposta · pendente |
 | 2026-11-14 | Da cozinha à mesa | Um salgado sendo finalizado e servido. Acervo atual tem só massa de red velvet; adaptar a pauta é uma opção a decidir. | Reel | Captação pendente |
 | 2026-11-17 | Favoritos da Suelen | Suelen apresenta os pedidos preferidos e por que gosta deles. | Carrossel | Proposta |
 | 2026-11-19 | Red velvet em detalhe | Foto da fatia e das camadas, com o doce como protagonista. | Estático | Proposta · checar uso |
-| 2026-11-21 | Open Coffee em uso | Uma tarde real de trabalho: notebook, café chegando e a casa em movimento. | Reel | Captação pendente |
+| 2026-11-21 | Caramelo salgado | Foto da bebida como protagonista, com luz quente e uma frase editorial curta sobre o preparo. | Estático | Proposta · pendente |
 | 2026-11-24 | Croque, red velvet e café | Mostrar salgado, doce e café como uma escolha de pedido — sem ser combo. | Carrossel | Proposta · checar uso |
 | 2026-11-26 | Favoritos do Marcos | Marcos conta sua escolha enquanto mostramos o pedido de perto. | Reel | Proposta |
 | 2026-11-28 | Mesa para grupos | Foto da mesa para grupos, na linha da mesa alta, convidando a reunir amigos. | Carrossel | Definido |
@@ -176,7 +176,7 @@ Alternar café, comida e experiência; três favoritos por mês em novembro e de
 - Captar: IMG_3294–3300.MOV. 3294 base na xícara; 3295 moagem; 3296 extração; 3297 mistura; 3298 vaporização; 3299 desenho; 3300 finalização.
 - Pendente: Cortar esperas, escolher abertura e conferir áudio/cor na edição. Os quadros mostram a sequência completa; não é uma revisão integral de som.
 - Reaproveitamento: Reaproveitar a estrutura com outras bebidas, alternando com doces e salgados.
-- Datas propostas: 2026-11-12.
+- Datas propostas: Sem data.
 - Fonte: Mensagem da Giovanna nesta conversa
 
 ### O seu parece melhor · 2026-12
@@ -189,6 +189,17 @@ Alternar café, comida e experiência; três favoritos por mês em novembro e de
 - Reaproveitamento: Usar outra situação caso o tema de encontro volte em janeiro; não repetir a mesma troca/edição.
 - Datas propostas: 2026-12-15.
 - Fonte: Pesquisas/REFERENCIAS_CAFETERIAS_31-10-2026.md · Meal swap adaptado e escolhido pela Giovanna
+
+### Pão de canela · 2026-11
+
+- Estado: Proposta · pendente.
+- Origem: Giovanna · substituição do post de mocha em 02/11.
+- Abordagem: Produto centralizado e reconhecível, cercado por tipografia editorial com “pão de canela” e pequenos detalhes da marca.
+- Captar: Selecionar uma foto real do pão de canela, preferencialmente vista superior ou em ângulo de 45 graus, com fundo simples e espaço para tipografia.
+- Pendente: Confirmar a foto final e a disponibilidade atual do produto. A referência orienta a linguagem visual; não copiar layout ou identidade de outras marcas.
+- Reaproveitamento: A estrutura pode virar uma série de produtos, variando composição e tipografia.
+- Datas propostas: 2026-11-12.
+- Fonte: Referências visuais enviadas pela Giovanna em 02/11/2026
 
 ### Choux por dentro · 2026-11
 
@@ -233,7 +244,7 @@ Foto de pet e criança autorizada, citada no histórico; fora deste Drive.
 
 Próximo passo: Localizar o original usado no planejamento; não é indicação de nova captação.
 
-### 2026-11-03 · oficina de yoga
+### 2026-11-03 · Yoga & brunch
 
 **Material: Existe em outro lugar**
 
@@ -265,13 +276,13 @@ Próximo passo: Selecionar, tratar e escrever. Usar novas imagens desta pasta pa
 
 Próximo passo: Localizar e conferir uso anterior, imagem e áudio. Os vídeos do mocha não substituem o coado.
 
-### 2026-11-12 · Mocha em preparo
+### 2026-11-12 · Pão de canela
 
-**Material: Pode ir para edição**
+**Material: Material a selecionar**
 
-IMG_3294–3300.MOV. Seleção: 3294 base na xícara; 3295 moagem; 3296 extração; 3297 mistura; 3298 vaporização; 3299 desenho; 3300 finalização.
+Nenhuma foto específica do pão de canela foi confirmada nesta atualização.
 
-Próximo passo: Cortar esperas, escolher abertura e conferir áudio/cor na edição. Os quadros mostram a sequência completa; não é uma revisão integral de som.
+Próximo passo: Selecionar uma foto real do produto, confirmar disponibilidade e produzir a peça tipográfica na identidade da Margô.
 
 ### 2026-11-14 · Da cozinha à mesa
 
@@ -297,13 +308,13 @@ Próximo passo: Ouvir 3158 (17,2 s). 3159 (8,4 s) mostra pessoa diferente de 315
 
 Próximo passo: Localizar fatia, conferir qualidade e uso anterior. Choux aberta é reserva possível, sem substituir automaticamente.
 
-### 2026-11-21 · Open Coffee em uso
+### 2026-11-21 · Caramelo salgado
 
-**Material: Precisa captar**
+**Material: Pode ir para arte**
 
-Não foram localizadas cenas de pessoas trabalhando no Drive revisado.
+IMG_3322–3328.HEIC. Seleção: 3324/3326: bebida inteira; 3327/3328: detalhe da cobertura.
 
-Próximo passo: Gravar pessoa trabalhando, café chegando e contexto da casa; confirmar condições vigentes do Open Coffee.
+Próximo passo: Confirmar o nome completo no cardápio e escolher a foto principal. A pasta mostra a bebida pronta; não contém vídeo de preparo.
 
 ### 2026-11-24 · Croque, red velvet e café
 

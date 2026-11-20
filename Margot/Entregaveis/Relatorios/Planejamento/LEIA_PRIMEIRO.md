@@ -1,6 +1,6 @@
 # Margô · planejamento e banco de ideias
 
-Versão vigente: v14 · 31/10/2026. Abrir `MARGO_CALENDARIO_E_IDEIAS.html`. Dados: `PLANEJAMENTO_MARGO_v14.json`; detalhamento: `PLANEJAMENTO_E_BANCO_DE_IDEIAS.md`.
+Versão vigente: v17 · 02/11/2026. Abrir `MARGO_CALENDARIO_E_IDEIAS.html`. Dados: `PLANEJAMENTO_MARGO_v17.json`; detalhamento: `PLANEJAMENTO_E_BANCO_DE_IDEIAS.md`.
 
 ## Favoritos · três por mês, durante dois meses
 
@@ -13,7 +13,7 @@ Datas sugeridas: um carrossel e um Reel por sócio preservados, com 9 a 12 dias 
 
 ## Outras pautas nos intervalos
 
-- Novembro: Croque 07/11, composição de Croque, red velvet e café 10/11, mocha 12/11, amigo secreto 24/11, red velvet 19/11, Open Coffee em uso 21/11, cozinha 14/11 e mesa para grupos 28/11.
+- Novembro: Yoga & brunch 03/11, Croque 07/11, coado 10/11, pão de canela 12/11, cozinha 14/11, red velvet 19/11, caramelo salgado 21/11, composição de Croque, red velvet e café 24/11, mesa para grupos 28/11 e amigo secreto 30/11.
 - Dezembro: amigo secreto 03/12, coado 10/12, troca de pedidos 15/12 (data provisória), cozinha com outro prato 22/12, além dos três favoritos. Espaço livre para novas pautas.
 - Janeiro: aniversário 07/01, mini-vlog de domingo 16/01 e date 21/01 como propostas; demais ideias permanecem no banco.
 - Promoções dependem de regras aprovadas. Pautas antigas dependem de checar uso anterior; cozinha e cenas novas dependem de captação. Nenhuma publicação foi agendada.
@@ -77,4 +77,22 @@ Esta versão mantém todas as datas, formatos e aprovações da v13. Cada post d
 
 Choux, caramelo e produtos avulsos entraram como três reservas sem data no banco. Marcos ainda não gravado e yoga em outro lugar, conforme Giovanna. Não houve troca automática de pautas ou de datas. O conceito de 14/11 segue pendente: aproveitar massa do red velvet é alternativa, não decisão.
 
-PDF atualizado com calendários e apêndice de materiais. JSON vigente: `PLANEJAMENTO_MARGO_v14.json`. Gerar com `python3 gerar_planejamento.py`, que também usa `integrar_materiais.py` e o inventário local. Histórico v13 preservado.
+PDF, HTML e JSON daquela rodada foram preservados como histórico v14. A versão vigente está descrita abaixo.
+
+## Pão de canela em 12/11 · v15
+
+Pedido mais recente da Giovanna prevalece: o Reel de mocha sai de 12/11 e permanece no banco, sem nova data. Em seu lugar entra um post estático de pão de canela, com o produto como protagonista e tipografia editorial inspirada nas referências enviadas, adaptada à identidade da Margô sem copiar layouts de outras marcas.
+
+O material permanece pendente: selecionar uma foto real do pão de canela e confirmar a disponibilidade do produto antes da arte. PDF atualizado com calendários e apêndice de materiais. JSON vigente: `PLANEJAMENTO_MARGO_v15.json`. Gerar com `python3 -X utf8 gerar_planejamento.py` no Windows; o script também usa `integrar_materiais.py` e o inventário local. Histórico v14 preservado.
+
+## Caramelo salgado em 21/11 · v16
+
+O Open Coffee em uso saiu de 21/11 e permanece no banco, sem nova data. No lugar entra um post estático da bebida de caramelo salgado: foto real como protagonista, luz quente e uma frase editorial curta sobre o preparo, inspirada na atmosfera da referência sem copiar sua identidade.
+
+Material localizado no Drive: `IMG_3322–3328.HEIC`. Priorizar `IMG_3324` ou `IMG_3326` para a bebida inteira; `IMG_3327` ou `IMG_3328` pode apoiar o detalhe da cobertura. Confirmar o nome completo no cardápio antes de finalizar a arte. JSON vigente: `PLANEJAMENTO_MARGO_v16.json`. Histórico v15 preservado.
+
+## Yoga & brunch em 03/11 · v17
+
+A proposta comercial mudou: em vez de R$ 10 pela aula com consumação separada, comunicar **R$ 50 por pessoa** pela experiência completa. Inclui aula de yoga, brunch com focaccia, trio de molhos e um café à escolha entre espresso, V60 ou latte.
+
+Não comunicar taxa do Sympla, data/horário da atividade ou outras regras até confirmação específica. O Reel da yoga continua registrado como existente em outro local. JSON vigente: `PLANEJAMENTO_MARGO_v17.json`. Histórico v16 preservado.

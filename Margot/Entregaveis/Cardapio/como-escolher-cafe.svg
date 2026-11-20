@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148mm" height="210mm" viewBox="0 0 592 840" role="img" aria-labelledby="title">
+<title id="title">Como você quer seu café? Guia de escolha da Margô</title>
+<rect width="592" height="840" fill="#F9EBE0"/>
+<style>
+text{font-family:Arial,sans-serif;fill:#3A082A}
+.title{font: bold 43px Georgia,serif}
+.section{font-size:22px;font-weight:bold}
+.group{font-size:14px;font-weight:bold;fill:#41571F}
+.item{font-size:12.5px}
+.hint{font-size:12px;fill:#3A082A}
+.rule{stroke:#3A082A;stroke-opacity:.25}
+</style>
+<text x="56" y="45" font-size="13" letter-spacing="2">GUIA DA XÍCARA</text>
+<text class="title" x="54" y="96">Como você quer</text>
+<text class="title" x="54" y="144">seu café?</text>
+<text class="hint" x="56" y="174">Temperatura → com ou sem leite → sabor → seu pedido</text>
+<rect x="54" y="201" width="300" height="48" rx="8" fill="#A3AD82"/>
+<rect x="367" y="201" width="193" height="48" rx="8" fill="#FFADC9"/>
+<text class="section" x="67" y="232">Quero quente ↓</text>
+<text class="section" x="379" y="232">Quero gelado ↓</text>
+<path class="rule" d="M360 261V722"/>
+<g transform="translate(56 0)">
+<rect y="256" width="293" height="19" rx="3" fill="#D5DBC6"/>
+<text x="6" y="270" font-size="12" font-weight="bold">↓ SEM LEITE</text>
+<g transform="translate(6 12)">
+<text class="group" y="275">Curto e intenso</text>
+<text class="item" y="293">Ristretto · o mais curto</text>
+<text class="item" y="309">Espresso Simples ou Duplo · uma ou duas doses</text>
+<text class="item" y="325">Red Eye · coado com duas doses de espresso</text>
+<text class="group" y="352">Mais leve, sem leite</text>
+<text class="item" y="370">Carioca Simples ou Duplo · espresso com água</text>
+<text class="group" y="397">Quero um filtrado</text>
+<text class="item" y="415">V60 · leve  /  Kalita · equilibrado</text>
+<text class="item" y="431">AeroPress · macio  /  Clever · encorpado</text>
+<text class="item" y="447">Prensa Francesa · corpo denso</text>
+<text class="item" y="463">Koar · outra opção de coado</text>
+</g>
+<rect y="487" width="293" height="19" rx="3" fill="#D5DBC6"/>
+<text x="6" y="501" font-size="12" font-weight="bold">↓ COM LEITE OU BEBIDA VEGETAL</text>
+<g transform="translate(6 26)">
+<text class="group" y="490">Quero sentir mais o café</text>
+<text class="item" y="508">Piccolo · pequeno e macio</text>
+<text class="item" y="524">Macchiato Simples ou Duplo · toque de espuma</text>
+<text class="item" y="540">Cortado · partes iguais de espresso e leite</text>
+<text class="item" y="556">Flat White · leite vaporizado e pouca espuma</text>
+<text class="group" y="583">Mais cremoso</text>
+<text class="item" y="601">Latte · mais leite  /  Cappuccino Italiano · espuma</text>
+<text class="group" y="628">Mais doce</text>
+<text class="item" y="644">Café Bombom · leite condensado</text>
+<text class="item" y="658">Mocha · chocolate</text>
+<text class="item" y="672">Latte Caramelo Salgado · caramelo e leite</text>
+<text class="item" y="686">Latte Mel &amp; Aveia · mel e bebida de aveia</text>
+</g>
+<text class="group" y="731">Com álcool</text>
+<text class="item" y="747">Irlandês Brasileiro · cachaça e açúcar mascavo</text>
+</g>
+<g transform="translate(380 0)">
+<rect x="-5" y="256" width="180" height="19" rx="3" fill="#FFD0E1"/>
+<text y="270" font-size="12" font-weight="bold">↓ SEM LEITE</text>
+<g transform="translate(0 12)">
+<text class="group" y="275">Mais suave</text>
+<text class="item" y="293">Cold Brew · extraído a frio</text>
+<text class="item" y="311">Latino Americano · espresso</text>
+<text class="hint" y="327">alongado com água</text>
+<text class="group" y="362">Cítrico e refrescante</text>
+<text class="item" y="380">Espresso Tônica</text>
+<text class="hint" y="396">Tônica e limão-siciliano</text>
+</g>
+<rect x="-5" y="418" width="180" height="19" rx="3" fill="#FFD0E1"/>
+<text y="432" font-size="12" font-weight="bold">↓ COM LEITE</text>
+<g transform="translate(0 17)">
+<text class="group" y="431">Doce e cremoso</text>
+<text class="item" y="449">Latte Caramelo Salgado Gelado</text>
+<text class="hint" y="465">Caramelo salgado e leite</text>
+<text class="item" y="489">Mocha Gelado · chocolate</text>
+</g>
+<text class="group" y="524">Com álcool</text>
+<text class="item" y="542">Caipirinha de Espresso</text>
+<text class="hint" y="558">Limão e cachaça ouro</text>
+<text class="item" y="582">Carajillo · espresso e Licor 43</text>
+</g>
+<rect x="54" y="766" width="506" height="55" rx="8" fill="#FFADC9"/>
+<text class="section" x="68" y="790">Me surpreende</text>
+<text class="hint" x="68" y="808">Conta pra Vitória um sabor que você gosta e deixa ela escolher.</text>
+</svg>

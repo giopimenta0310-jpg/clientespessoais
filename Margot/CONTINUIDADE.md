@@ -3,7 +3,7 @@
 ## Começar pelo que está vigente
 
 1. Abra `CONTEXTO_ATUAL.md`.
-2. Para novembro em diante, abra `Entregaveis/Relatorios/README.md` e o calendário v14 em `Entregaveis/Relatorios/Planejamento/MARGO_CALENDARIO_E_IDEIAS.html`. Para outubro, leia `Entregaveis/CALENDARIO_ATUALIZADO_25_A_30_OUTUBRO.md` e `Entregaveis/OPEN_COFFEE_E_OFICINA_CROCHE_COPIES_ATUALIZADAS.md`. As copies de 19/10 permanecem em `Entregaveis/Replanejamento-19-outubro/CALENDARIO_E_COPIES_APROVADAS.md`, com datas posteriores substituídas pelo calendário atualizado.
+2. Para novembro em diante, abra `Entregaveis/Relatorios/README.md` e o calendário v17 em `Entregaveis/Relatorios/Planejamento/MARGO_CALENDARIO_E_IDEIAS.html`. Para outubro, leia `Entregaveis/CALENDARIO_ATUALIZADO_25_A_30_OUTUBRO.md` e `Entregaveis/OPEN_COFFEE_E_OFICINA_CROCHE_COPIES_ATUALIZADAS.md`. As copies de 19/10 permanecem em `Entregaveis/Replanejamento-19-outubro/CALENDARIO_E_COPIES_APROVADAS.md`, com datas posteriores substituídas pelo calendário atualizado.
 3. Consulte `Conversa/continuacao-2026-10.md` para entender as decisões. É uma síntese, não uma transcrição literal de todas as mensagens.
 4. Para conteúdo de Instagram, leia `Sistema-de-conteudo/margo-social-workflow/SKILL.md` e a referência de marca que ele indica.
 
@@ -71,6 +71,6 @@ Não presumir que uma arte foi publicada porque a copy foi aprovada. Não tratar
 
 ## Planejamento e material · atualização de 02/11
 
-O Git agora inclui diagnóstico de outubro, calendário vigente v14 de novembro a janeiro, fontes editáveis, banco de ideias e inventário visual. Comece por `Entregaveis/Relatorios/README.md`. Versões anteriores são histórico.
+O repositório agora inclui diagnóstico de outubro, calendário vigente v17 de novembro a janeiro, fontes editáveis, banco de ideias e inventário visual. Comece por `Entregaveis/Relatorios/README.md`. A v16 e as versões anteriores são histórico.
 
 O HTML mantém edições no navegador: exporte o JSON para transportar essas edições; elas não são sincronizadas pelo Git automaticamente. Os campos de material mostram arquivos e próximos passos sem indicar aprovação/publicação. Não gravado: Marcos. Fora da pasta: yoga. Faltas de material antigo precisam ser localizadas, não presumidas como necessidade de regravar.

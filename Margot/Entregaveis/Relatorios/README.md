@@ -1,20 +1,20 @@
 # Relatórios, calendário e materiais — Margô
 
-Atualizado no Git em 02/11/2026. Decisões e inventário com corte em 31/10; relatório editorial com coleta de 30/10.
+Atualizado localmente em 02/11/2026. Decisões e inventário com corte em 31/10; relatório editorial com coleta de 30/10.
 
 ## Abrir primeiro
 
 - [Calendário vigente interativo](Planejamento/MARGO_CALENDARIO_E_IDEIAS.html): diagnóstico, calendário de novembro a janeiro, banco de ideias e materiais por post. Baixe/clone o repositório e abra o HTML no navegador.
 - [Calendário vigente em PDF](Planejamento/CALENDARIOS_NOVEMBRO_A_JANEIRO.pdf).
-- [Dados editáveis v14](Planejamento/PLANEJAMENTO_MARGO_v14.json) e [guia de continuidade](Planejamento/LEIA_PRIMEIRO.md).
+- [Dados editáveis v17](Planejamento/PLANEJAMENTO_MARGO_v17.json) e [guia de continuidade](Planejamento/LEIA_PRIMEIRO.md).
 - [Inventário visual do Drive](Planejamento/Inventario-Drive/GUIA_MATERIAIS_E_PRIORIDADES.html) e [resumo em PDF](Planejamento/Inventario-Drive/GUIA_MATERIAIS_E_PRIORIDADES.pdf).
 - [Diagnóstico resumido de outubro](2026-10/RESUMO_DIAGNOSTICO_OUTUBRO_v01.pdf); [análise editorial com fundamentos](2026-10/RELATORIO_EDITORIAL_OUTUBRO_v03.md).
 
 ## Estado vigente
 
-O calendário v14 preserva datas, formatos e aprovações da v13 e integra seleção e pendências dos materiais. Versões anteriores são históricas. Datas planejadas não comprovam publicação. Não houve nova checagem de Instagram em 02/11.
+O calendário v17 atualiza 03/11 para Yoga & brunch por R$ 50, com aula, focaccia, trio de molhos e um café incluídos. Mantém o pão de canela em 12/11 e o caramelo salgado em 21/11. A v16 e as versões anteriores são históricas. Datas planejadas não comprovam publicação. Não houve nova checagem de Instagram em 02/11.
 
-Favoritos: novembro — Bruna 05/11 (carrossel), Suelen 17/11 (carrossel), Marcos 26/11 (Reel); dezembro — Bruna 08/12 (Reel), Marcos 17/12 (carrossel), Suelen 29/12 (Reel). Mocha 12/11; mesa para grupos 28/11; amigo secreto 30/11 com regras pendentes.
+Favoritos: novembro — Bruna 05/11 (carrossel), Suelen 17/11 (carrossel), Marcos 26/11 (Reel); dezembro — Bruna 08/12 (Reel), Marcos 17/12 (carrossel), Suelen 29/12 (Reel). Pão de canela 12/11; mesa para grupos 28/11; amigo secreto 30/11 com regras pendentes.
 
 Marcos ainda não gravado; yoga em outro local. No Drive foram inventariados 110 arquivos (93 fotos e 17 vídeos). Há material de Bruna, Suelen, Croque, mocha, mesa para grupos, choux abertas, caramelo e avulsos. Vídeos do red velvet mostram a massa, não a produção completa até o serviço. Áudio não auditado; revisão por quadros não substitui edição.
 
