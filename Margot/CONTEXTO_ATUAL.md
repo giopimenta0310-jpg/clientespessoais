@@ -1,11 +1,15 @@
 # Contexto atual — Margô Cafés Especiais
 
-**Atualizado em:** 20/11/2026
+**Atualizado em:** 09/12/2026
 **Fase:** operação e atração de visitas; a inauguração já aconteceu.
 **Abertura confirmada:** 10/10/2026
 **Instagram:** `@margocafesespeciais`
 **Endereço:** Rua Presidente de Gaulle, 3331, Joinville
 **Google Maps:** https://share.google/Ucknxjqq5JECkXUXs
+
+## Retomada de dezembro · 09/12
+
+Abrir primeiro o [registro de decisões de dezembro](Conversa/decisoes-2026-12-09.md). Ele reúne a programação informada pela casa, os materiais produzidos, as legendas em avaliação e as pendências. Nas pautas de Favoritos, vitrine, oficinas, Sessions e Natal, usar essas decisões posteriores ao calendário v17. A data do pré-Natal segue entre 18 e 20/12.
 
 ## Pilares de conteúdo na prática · leitura de 20/11
 
@@ -20,7 +24,13 @@ O [guia de marca para Instagram](Sistema-de-conteudo/margo-social-workflow/refer
 
 O [diagnóstico estratégico](Entregaveis/diagnostico-e-planejamento-lancamento-margo-v03.md) organiza os assuntos em café e descoberta, cozinha e desejo, Margô como lugar, e pessoas, cultura e bastidores. O guia de Instagram organiza as pautas pela função. Café e cozinha continuam com espaço próprio no calendário. A cultura local aparece nas pessoas convidadas e na programação da casa. “A casa e os encontros” é uma síntese da fase pós-abertura, sem registro de aprovação de um novo nome de pilar.
 
+## Oficinas infantis de dezembro
+
+Em 05/12, Giovanna compartilhou a programação de férias com a Kunst Pinturas Faciais. A atualização da Suelen substitui massinha por enfeite de Natal em 10/12, às 15h, por R$ 25. Plantio de florzinhas em 16/12, às 15h, por R$ 25. Pintura em mini quadrinhos em 18/12, às 15h, por R$ 30. Oficina surpresa de Natal em 22/12, às 15h, por R$ 30. As atividades duram de 30 a 50 minutos. Dos 4 aos 7 anos, um responsável de 16 anos ou mais acompanha a criança na oficina. A partir de 8 anos, a criança pode fazer a atividade sozinha, desde que o responsável permaneça na casinha. Giovanna confirmou as inscrições pelo link da bio. Copy do carrossel e legenda em proposta.
+
 ## Continuidade de novembro
+
+- Em 24/11, Giovanna informou uma nova oficina de arranjo natalino com garrafas, com Katia Baeta, marcada para quarta-feira, 09/12, das 15h às 17h, por R$ 35 com material incluído. A ilustração da Margozinha com os três modelos foi produzida. O texto da arte e a legenda são propostas. O canal de inscrição ainda não foi informado.
 
 - Para as datas dos cards, consultar o [registro de 04/11](Entregaveis/CADASTRO_PLATAFORMA_04-11-2026.md) e as atualizações posteriores da agenda. O arquivo v17 registra o planejamento de 02/11.
 - A agenda informada em 17/11 inclui oficina de kokedamas em 29/11, Yoga & Brunch em 06/12 e Margô Sessions em 13/12. As datas são dos encontros. O texto de divulgação da segunda edição do yoga foi elaborado como proposta.

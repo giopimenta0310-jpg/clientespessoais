@@ -4,6 +4,7 @@ Atualizado localmente em 02/11/2026. Decisões e inventário com corte em 31/10;
 
 ## Abrir primeiro
 
+- [Decisões posteriores à v17, consolidadas em 09/12](../../Conversa/decisoes-2026-12-09.md). Consultar antes de usar as datas sugeridas para Favoritos, vitrine, oficinas, Sessions e Natal.
 - [Calendário vigente interativo](Planejamento/MARGO_CALENDARIO_E_IDEIAS.html): diagnóstico, calendário de novembro a janeiro, banco de ideias e materiais por post. Baixe/clone o repositório e abra o HTML no navegador.
 - [Calendário vigente em PDF](Planejamento/CALENDARIOS_NOVEMBRO_A_JANEIRO.pdf).
 - [Dados editáveis v17](Planejamento/PLANEJAMENTO_MARGO_v17.json) e [guia de continuidade](Planejamento/LEIA_PRIMEIRO.md).
