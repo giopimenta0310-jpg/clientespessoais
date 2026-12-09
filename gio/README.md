@@ -50,3 +50,7 @@ Proposta em discussão, de 22/10/2026: [calendário de duas semanas, pesquisa e 
 > Profissionalizar os sinais do perfil, não esterilizar a pessoa.
 
 O objetivo não é transformar Giovanna em uma personagem corporativa. É fazer com que personalidade, repertório e vida real convivam com provas claras de competência, processo e trabalho.
+
+## Reel de estreia · dezembro de 2026
+
+Consultar o [guia de produção do Reel 01](13-guia-de-producao-reel-01.md) para retomar a paleta, os usos tipográficos, as frases dos stickers, o gancho em Remotion, as legendas e a pose da personagem para a capa.
