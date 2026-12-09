@@ -173,3 +173,7 @@ Giovanna quer começar a produzir e gravar em lote para sustentar duas a três s
 Foi solicitada pesquisa atual com o fluxo da marca e um calendário de duas semanas, com duas a três publicações semanais e seis a oito ideias, priorizando Reels.
 
 Foi preparada a proposta `12-calendario-proposto-duas-semanas-2026-10-22.md`: seis conteúdos principais (quatro Reels, um carrossel e um estático), mais duas reservas (um Reel e um carrossel). O arquivo reúne fontes e limites da pesquisa, datas sugeridas, roteiros, captações e produção em lote. É um rascunho para discussão, ainda não aprovado nem publicado. A direção sugerida não depende de contagem regressiva financeira ou de anunciar a demissão.
+
+## Reel de estreia · dezembro de 2026
+
+Consultar o [guia de produção do Reel 01](../13-guia-de-producao-reel-01.md) para retomar a paleta, os usos tipográficos, as frases dos stickers, o gancho em Remotion, as legendas e a pose da personagem para a capa.
