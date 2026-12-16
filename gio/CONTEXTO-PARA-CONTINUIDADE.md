@@ -122,3 +122,7 @@ Toda decisão ou entrega relevante produzida em conversas futuras deve ser incor
 ## Reel de estreia · dezembro de 2026
 
 Consultar o [guia de produção do Reel 01](13-guia-de-producao-reel-01.md) para retomar a paleta, os usos tipográficos, as frases dos stickers, o gancho em Remotion, as legendas e a pose da personagem para a capa.
+
+## Gio nos vídeos e nas capas dos Reels · 16 de dezembro de 2026
+
+Para cada vídeo, criar uma ilustração completa da Gio com o rosto e as proporções do [modelo oficial](Assets/Personagens/Referencias-oficiais/giovanna-em-pe-oficial.svg). A roupa e os acessórios seguem o que Giovanna usou naquela gravação. Para as capas, a direção em teste combina a cabeça fotográfica da Giovanna com o corpo ilustrado daquele vídeo. Entregar o corpo sem cabeça em PNG transparente para Giovanna montar a capa. O [guia da personagem](Assets/Personagens/README.md#como-ilustrar-a-gio-em-cada-reel) reúne as regras e a referência visual do primeiro Reel.

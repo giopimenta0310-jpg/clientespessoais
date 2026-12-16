@@ -36,11 +36,13 @@ No CapCut, o projeto trabalhado foi o **1126**, com 63 trechos de legenda. A ver
 
 ## Personagem e capa
 
+A direção mais recente para a capa é a [colagem com cabeça fotográfica e corpo ilustrado](Assets/Personagens/README.md#referência-de-capa-do-reel-01). A versão com as mãos nos bolsos serve de referência para a montagem. A pose com microfone e mão estendida registra o estudo anterior.
+
 Usar o [modelo oficial da Giovanna](Assets/Personagens/Referencias-oficiais/giovanna-em-pe-oficial.svg) para a identidade da personagem. Para **este dia de gravação**, a ilustração “Giovanna em pose pensativa.png” é a referência de figurino, rosto e proporções. A foto orienta o gesto. A expressão pode ser mais leve que a da foto.
 
 - **Rosto e cabelo.** Preservar as bochechas redondas, os olhos pequenos, o nariz angular, o sorrisinho e o cabelo comprido vinho. Nas versões anteriores, a expressão séria e a mudança das proporções afastaram a ilustração da personagem.
 - **Figurino.** Regata de alças finas em renda rosa-claro, busto discreto, jeans preto, argolas douradas e dois colares delicados. Na pose de corpo inteiro, manter os tênis pretos.
-- **Pose da capa.** Giovanna gostou da versão com o microfone de lapela perto da boca. O último ajuste pedido foi dobrar o braço livre e virar a palma para cima, como quem apresenta um título. Deixar espaço acima dos dedos, à esquerda da imagem. A própria Giovanna fará a composição do texto.
+- **Estudo anterior de pose.** Giovanna gostou da versão com o microfone de lapela perto da boca. O ajuste nessa versão foi dobrar o braço livre e virar a palma para cima, como quem apresenta um título. Deixar espaço acima dos dedos, à esquerda da imagem. A própria Giovanna fará a composição do texto.
 - **Entrega.** Personagem isolada em PNG transparente. A versão “Personagem cartoon com mão estendida.png” já foi produzida. A prévia exibiu brilho no contorno. Conferir o recorte sobre o fundo real da capa. A aprovação final dessa última pose ainda está em aberto.
 
 A pose anterior foi salva como “Retrato com microfone de lapela.png”. Na pasta local do projeto, os renders para montagem são `gancho-gio/gancho-transparente.mov` e `legendas-gio-1126.mov`.

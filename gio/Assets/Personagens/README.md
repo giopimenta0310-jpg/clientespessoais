@@ -16,7 +16,21 @@ Esses dois arquivos são a referência canônica atual. As imagens rasterizadas 
 - Sempre representar cinco dedos em cada mão visível.
 - Manter rosto e expressões naturais.
 - Usar poses naturais.
-- Preservar os traços, proporções, roupa, acessórios, cabelo e cores do SVG oficial.
+- O SVG oficial define o rosto, o corpo, as proporções e o estilo do desenho. Manter as bochechas arredondadas, os olhos pequenos, o nariz angular, o sorriso discreto e o cabelo comprido vinho. A expressão e o gesto podem acompanhar a cena.
+- A roupa e os acessórios acompanham a gravação. Usar um frame do vídeo para conferir modelagem, cores, textura, alças, decote, joias e calçados visíveis. Adaptar a roupa ao corpo da Gio e preservar a silhueta e as proporções da personagem.
+
+## Como ilustrar a Gio em cada Reel
+
+1. Abrir o [SVG da Gio](Referencias-oficiais/giovanna-em-pe-oficial.svg) ao lado de um frame do dia da gravação. Usar o SVG para desenhar a personagem e o frame para vestir a Gio.
+2. Criar a ilustração completa daquele vídeo com o rosto desenhado de sempre. Conferir lado a lado com o SVG se o formato do rosto, o volume do cabelo e as proporções do corpo continuam reconhecíveis.
+3. Para a capa em colagem, usar o mesmo corpo e figurino da ilustração completa. Retirar cabeça, cabelo e brincos, deixando um trecho curto do pescoço para encaixar a cabeça fotográfica. Preservar os colares que aparecem no vídeo.
+4. Entregar o corpo em PNG transparente com bordas limpas, sem halo, fundo ou texto. Testar o recorte sobre uma superfície clara e outra escura. Giovanna adiciona a própria cabeça recortada, o fundo e o título na montagem.
+
+### Referência de capa do Reel 01
+
+[Corpo ilustrado da Gio sem cabeça.png](https://chatgpt.com/library?file_id=libfile_db06a185d0748191874d8b62b05a3e07&account_id=personal) · arquivo original na conta da Giovanna, com acesso restrito.
+
+Nesta gravação, a Gio usa regata rosa-claro de alças finas com renda floral, dois colares dourados, jeans preto de pernas largas e tênis pretos com cadarços e sola brancos. Na referência, ela está de frente, com os ombros levemente levantados e as mãos nos bolsos. A pose pode variar conforme a ideia da capa. A combinação de cabeça fotográfica e corpo ilustrado é a direção em teste para a série.
 
 ## Regras permanentes do Suki
 
