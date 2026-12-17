@@ -66,3 +66,10 @@ O texto pode ser organizado e intencional sem perder a oralidade. A regra é: pr
 
 Nem todo conteúdo precisa ensinar, vender ou terminar com uma pergunta. Alguns posts podem existir para mostrar um trabalho, registrar uma referência, contar uma história ou dividir algo bonito.
 
+## Como explicar uma decisão de design
+
+- Escrever pensando em quem chegou pelo feed e pode contratar a Gio. A capa precisa dar um motivo específico para abrir o post e funcionar sem contexto prévio.
+- Em cada exemplo real, ligar a necessidade do público à decisão de design e ao que ela ajuda a pessoa a entender, sentir ou fazer. Nomear os detalhes que aparecem na peça. Evitar frases de efeito e generalidades que serviriam para qualquer marca.
+- Mostrar como a Gio trabalha e por que cada escolha fez sentido naquele projeto. Evitar julgar o trabalho de outras pessoas ou apresentar o próprio método como regra universal.
+- Soar como uma conversa, com frases claras e transições naturais. Evitar repetir “e aí”, “daí”, “aqui” e “ali” como muletas.
+- Em carrosséis de projeto, dar a quem lê uma ideia que consiga aplicar à própria marca. A legenda complementa os slides e o convite final vem do assunto do post.
