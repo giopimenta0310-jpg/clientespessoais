@@ -1,5 +1,9 @@
 # Contexto para continuidade
 
+## Produção e copies de dezembro de 2026
+
+Veja o [registro de dezembro](14-copies-e-producao-dezembro-2026.md) para a sequência de apresentação do perfil, as legendas mais recentes, o Reel do livro, a série de projetos, o carrossel sobre a Margô e os links para as referências visuais. As decisões mais recentes deste registro prevalecem sobre propostas anteriores para esses conteúdos.
+
 ## Atualização de produção — 22/10/2026
 
 Giovanna gostou da proposta de produzir em lote, mas retirou as ideias “olha o que muda quando sai da tela”, “essa versão não foi escolhida” e “a cliente da vez sou eu”. Pediu um guia considerando gravações a partir de agora, sem depender de qualquer acervo. O guia `13-guia-de-gravacao-do-zero-2026-10-22.md` operacionaliza essa restrição com seis conteúdos principais, duas reservas e cenas de apoio. A nova lista de assuntos e os textos permanecem propostas. Essa restrição prevalece sobre o calendário anterior e sobre sugestões históricas de reaproveitar materiais.
