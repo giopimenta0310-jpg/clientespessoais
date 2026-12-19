@@ -1,15 +1,17 @@
 # Contexto atual — Margô Cafés Especiais
 
-**Atualizado em:** 09/12/2026
+**Atualizado em:** 15/12/2026
 **Fase:** operação e atração de visitas; a inauguração já aconteceu.
 **Abertura confirmada:** 10/10/2026
 **Instagram:** `@margocafesespeciais`
 **Endereço:** Rua Presidente de Gaulle, 3331, Joinville
 **Google Maps:** https://share.google/Ucknxjqq5JECkXUXs
 
-## Retomada de dezembro · 09/12
+## Retomada de dezembro · 15/12
 
-Abrir primeiro o [registro de decisões de dezembro](Conversa/decisoes-2026-12-09.md). Ele reúne a programação informada pela casa, os materiais produzidos, as legendas em avaliação e as pendências. Nas pautas de Favoritos, vitrine, oficinas, Sessions e Natal, usar essas decisões posteriores ao calendário v17. A data do pré-Natal segue entre 18 e 20/12.
+Abra o [registro de produção de 15/12](Conversa/decisoes-2026-12-15.md) para retomar as artes e as copies mais recentes, incluindo a oficina de cerâmica, os posts de Natal e Ano Novo, o matcha latte gelado, a janela com boia e as padronagens. As datas confirmadas pela Suelen em 14/12 prevalecem para a virada. A casa abre de 26 a 29/12, fecha em 30 e 31/12 e 1º/01, e retoma o atendimento normal a partir de 2/01.
+
+O [registro de 09/12](Conversa/decisoes-2026-12-09.md) reúne as decisões anteriores sobre Favoritos, vitrine, oficinas, Sessions e Natal. A data do pré-Natal segue entre 18 e 20/12.
 
 ## Pilares de conteúdo na prática · leitura de 20/11
 

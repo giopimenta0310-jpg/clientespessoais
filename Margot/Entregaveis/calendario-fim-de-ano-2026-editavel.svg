@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <title>Funcionamento de fim de ano da Margô</title>
+  <desc>Calendário de dezembro de 2026 e janeiro de 2027. Dias abertos em verde e dias fechados com contorno rosa.</desc>
+  <rect x="8" y="8" width="884" height="1184" rx="52" fill="#F9EBE0"/>
+  <g font-family="Arial, sans-serif" fill="#292125">
+    <text x="90" y="120" font-size="42" font-weight="500">Fim de ano na Margô</text>
+    <text x="90" y="210" font-size="27" letter-spacing="4">DEZEMBRO 2026</text>
+    <g font-size="23" text-anchor="middle">
+      <text x="115" y="270">D</text><text x="225" y="270">S</text><text x="335" y="270">T</text><text x="445" y="270">Q</text><text x="555" y="270">Q</text><text x="665" y="270">S</text><text x="775" y="270">S</text>
+    </g>
+    <path d="M90 294H800" stroke="#544B49" stroke-width="1"/>
+    <g fill="#A3AD82"><circle cx="775" cy="353" r="33"/><circle cx="115" cy="433" r="33"/><circle cx="225" cy="433" r="33"/><circle cx="335" cy="433" r="33"/><circle cx="775" cy="680" r="33"/></g>
+    <g fill="none" stroke="#C97A98" stroke-width="2">
+      <circle cx="555" cy="353" r="33"/><circle cx="445" cy="433" r="33"/><circle cx="555" cy="433" r="33"/><circle cx="665" cy="680" r="33"/>
+      <path d="M665 311 C661 312 660 318 655 323 L643 337 Q639 341 644 344 L649 346 L635 358 Q631 362 636 366 L658 371 L658 379 Q658 383 662 383 H668 Q672 383 672 379 V371 L694 366 Q699 363 695 358 L681 346 L686 344 Q691 341 687 337 L675 323 Q670 318 667 312 Z"/>
+    </g>
+    <g font-size="30" text-anchor="middle">
+      <text x="115" y="363">20</text><text x="225" y="363">21</text><text x="335" y="363">22</text><text x="445" y="363">23</text><text x="555" y="363">24</text><text x="665" y="363">25</text><text x="775" y="363">26</text>
+      <text x="115" y="443">27</text><text x="225" y="443">28</text><text x="335" y="443">29</text><text x="445" y="443">30</text><text x="555" y="443">31</text>
+    </g>
+    <text x="90" y="535" font-size="27" letter-spacing="4">JANEIRO 2027</text>
+    <g font-size="23" text-anchor="middle">
+      <text x="115" y="596">D</text><text x="225" y="596">S</text><text x="335" y="596">T</text><text x="445" y="596">Q</text><text x="555" y="596">Q</text><text x="665" y="596">S</text><text x="775" y="596">S</text>
+    </g>
+    <path d="M90 617H800" stroke="#544B49" stroke-width="1"/>
+    <g font-size="30" text-anchor="middle">
+      <text x="665" y="690">1</text><text x="775" y="690">2</text>
+      <text x="115" y="770">3</text><text x="225" y="770">4</text><text x="335" y="770">5</text><text x="445" y="770">6</text><text x="555" y="770">7</text><text x="665" y="770">8</text><text x="775" y="770">9</text>
+    </g>
+    <g font-size="26">
+      <text x="90" y="900">24 e 25/12 · fechado</text>
+      <text x="90" y="955">26 a 29/12 · aberto</text>
+      <text x="90" y="1010">30 e 31/12 e 1/1 · fechado</text>
+      <text x="90" y="1065">A partir de 2/1 · atendimento normal</text>
+    </g>
+  </g>
+</svg>

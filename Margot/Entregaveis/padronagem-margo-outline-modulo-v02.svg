@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+ <title>Margô — módulo de padronagem em contorno</title>
+ <rect width="600" height="600" fill="#F9EBE0"/>
+ <defs>
+  <g id="casa" fill="none" stroke="#41571F" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M3 46 57 4 111 46M14 39v49h86V39M45 88V58h24v30M50 28h15v14H50zM19 67h16V51H19zM79 51h15v16H79zM2 89h110"/>
+  </g>
+  <g id="xicara" fill="none" stroke="#41571F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M4 25h74c0 31-11 42-36 42S4 56 4 25Zm74 7h10c16 0 16 24-10 24M0 75h89M21 11c-7-8 8-9 2-17M43 11c-7-8 8-9 2-17M63 11c-7-8 8-9 2-17"/>
+  </g>
+  <g id="coador" fill="none" stroke="#41571F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M4 2h70L61 34H17zM18 8l8 20M31 8l4 20M47 8l-3 20M61 8l-8 20M23 34v10L8 76q-3 8 6 9h51q9-1 6-9L56 44V34M16 67h47M70 48q20-3 18 18"/>
+  </g>
+  <g id="vinil" fill="none" stroke="#41571F" stroke-width="3" stroke-linecap="round">
+   <circle cx="44" cy="44" r="40"/><circle cx="44" cy="44" r="12"/><circle cx="44" cy="44" r="3"/><path d="M20 28A29 29 0 0 1 43 15M17 36A29 29 0 0 1 20 28M65 60A29 29 0 0 1 45 73"/>
+  </g>
+  <g id="planta" fill="none" stroke="#41571F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M12 53h49l-6 34H18zM36 53V15M36 39C13 39 11 17 11 17c19 0 25 10 25 22ZM36 31C36 11 54 5 57 5c2 17-8 26-21 26Z"/>
+  </g>
+  <g id="grao" fill="none" stroke="#985784" stroke-width="2.8"><ellipse cx="11" cy="16" rx="9" ry="15" transform="rotate(32 11 16)"/><path d="M16 5c-11 6-1 13-10 22"/></g>
+ </defs>
+ <use href="#casa" x="38" y="42"/>
+ <use href="#xicara" x="254" y="45"/>
+ <use href="#vinil" x="454" y="50"/>
+ <use href="#coador" x="45" y="244"/>
+ <use href="#planta" x="273" y="240"/>
+ <use href="#casa" x="443" y="238"/>
+ <use href="#vinil" x="55" y="444"/>
+ <use href="#xicara" x="250" y="453"/>
+ <use href="#coador" x="461" y="440"/>
+ <use href="#grao" x="187" y="176"/><use href="#grao" x="390" y="177"/><use href="#grao" x="185" y="390"/><use href="#grao" x="390" y="390"/>
+</svg>

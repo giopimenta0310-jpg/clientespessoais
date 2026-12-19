@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="610" viewBox="0 0 500 610">
+ <title>Bolinha com ondas</title>
+ <defs>
+  <clipPath id="bola"><circle cx="250" cy="350" r="220"/></clipPath>
+  <pattern id="ondas" width="90" height="35" patternUnits="userSpaceOnUse"><path d="M-23 18Q0 -1 23 18T68 18T113 18" fill="none" stroke="#FFFAF5" stroke-width="3"/></pattern>
+ </defs>
+ <circle cx="250" cy="350" r="220" fill="#EFE1DB"/>
+ <g clip-path="url(#bola)"><rect x="20" y="120" width="460" height="460" fill="url(#ondas)"/><path d="M102 510Q320 525 439 385Q470 337 470 300V580H80Z" fill="#827E7B" opacity=".22"/></g>
+ <path d="M210 130V96a40 40 0 0 1 80 0v34" fill="none" stroke="#FFF9F4" stroke-width="8"/>
+ <rect x="202" y="108" width="96" height="62" rx="12" fill="#FFF9F4"/>
+</svg>

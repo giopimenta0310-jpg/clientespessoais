@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="610" viewBox="0 0 500 610">
+ <title>Bolinha com listras</title>
+ <defs><clipPath id="bola"><circle cx="250" cy="350" r="220"/></clipPath></defs>
+ <circle cx="250" cy="350" r="220" fill="#4E5421"/>
+ <g clip-path="url(#bola)" fill="#E9241B">
+  <path d="M250 130C80 145 20 245 25 350S90 550 250 570C130 515 110 200 250 130Z"/>
+  <path d="M250 130C150 180 145 520 250 570C210 440 210 260 250 130Z"/>
+  <path d="M250 130C350 180 355 520 250 570C290 440 290 260 250 130Z"/>
+  <path d="M250 130C420 145 480 245 475 350S410 550 250 570C370 515 390 200 250 130Z"/>
+  <path d="M18 465Q250 570 482 465V610H18Z" fill="#000" opacity=".12"/>
+ </g>
+ <path d="M210 130V96a40 40 0 0 1 80 0v34" fill="none" stroke="#FFF9F4" stroke-width="8"/>
+ <rect x="202" y="108" width="96" height="62" rx="12" fill="#FFF9F4"/>
+</svg>
