@@ -1,5 +1,9 @@
 # gio. — base de contexto da marca pessoal
 
+## Produção e copies de dezembro de 2026
+
+Veja o [registro de dezembro](14-copies-e-producao-dezembro-2026.md) para a sequência de apresentação do perfil, as legendas mais recentes, o Reel do livro, a série de projetos, o carrossel sobre a Margô e os links para as referências visuais. As decisões mais recentes deste registro prevalecem sobre propostas anteriores para esses conteúdos.
+
 Esta pasta concentra o contexto estratégico construído para a marca pessoal de Giovanna Pimenta, a `gio.`. Ela existe para que o trabalho possa continuar em qualquer dispositivo sem depender do histórico de um chat específico.
 
 ## Comece por aqui
