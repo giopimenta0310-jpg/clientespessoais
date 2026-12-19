@@ -10,6 +10,22 @@ O perfil pessoal também apresenta o estúdio. Começar pelo Reel da demissão, 
 
 Vídeo final entregue. Gancho “há um pouco mais de um mês, eu me demiti”. A linha pessoal é “tô tentando me reapaixonar pelo design”. Na legenda, partir de quem já conhece a Giovanna pelo perfil pessoal e apresentar a Gio designer, a saída para trabalhar por conta e a vontade de compartilhar o processo. [Vídeo 1 - Introdução.mp4](https://chatgpt.com/library?file_id=libfile_cc4d6aafdf888191ba5bb117b4b4f8e3&account_id=personal).
 
+> acho que a maioria de vocês aqui já me conhece como a giovanna, mas queria apresentar um pouquinho da gio, a designer. :)
+>
+> é até engraçado pensar que eu passei tantos anos falando sobre o quanto eu amava fazer design e, de repente, me vi com saudade de fazer uma coisa que eu fazia todos os dias.
+>
+> e aí, há pouco mais de um mês, eu tomei uma decisão que me deu (e ainda dá) um medinho considerável kkkkkkk
+>
+> me demiti e resolvi dar uma chance pra mim mesma.
+>
+> e como eu sempre tive vontade de compartilhar mais sobre o que eu faço, achei que esse seria um bom momento pra começar. até porque eu também tô descobrindo como é que se faz tudo isso.
+>
+> então, pra quem já me conhece, talvez vocês conheçam um outro ladinho meu por aqui. e pra quem tá chegando agora, muito prazer! 💗
+>
+> eu sou a gio e tô tentando me reapaixonar pelo design.
+
+Referências da capa em colagem: [layout visual](https://chatgpt.com/library?file_id=libfile_60fe4ce0d0488191a84a5bb251f857be&account_id=personal), [corpo ilustrado sem cabeça](https://chatgpt.com/library?file_id=libfile_db06a185d0748191874d8b62b05a3e07&account_id=personal) e [recorte fotográfico de rosto e cabelo](https://chatgpt.com/library?file_id=libfile_e5606900c5e881919b44b7f9a470625a&account_id=personal). Figurino deste Reel: blusa rosa de renda e jeans preto. O fundo e o texto entram na montagem do post.
+
 ### Carrossel · mas o que que é a gio?
 
 A capa e os cards apresentam branding, editorial, web design e social media com projetos reais. O último slide convida para o direct.
